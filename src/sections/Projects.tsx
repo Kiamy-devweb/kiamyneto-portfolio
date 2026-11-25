@@ -160,23 +160,27 @@ export default function Projects() {
                     </a>
                   )}
 
-                  {project.id === 3 ? (
-                  <a
-                    className="project-details"
-                    href="/projects/netostore"
-                    aria-label="Explore NetoStore project"
-                  >
-                    Explore project
-                    <ArrowUpRight size={16} />
-                  </a>
                   
-                  ) : (
+{project.id === 1 || project.id === 3 ? (
+  <a
+    className="project-details"
+    href={
+      project.id === 1
+        ? "/projects/nos"
+        : "/projects/netostore"
+    }
+    aria-label={`Explore ${project.title} project`}
+  >
+    Explore project
+    <ArrowUpRight size={16} />
+  </a>
+) : (
+  <span className="project-details">
+    Explore project
+    <ArrowUpRight size={16} />
+  </span>
+)}
 
-                    <span className="project-details">
-                    Explore project
-                    <ArrowUpRight size={16} />
-                  </span>
-                  )}
                 </div>
               </div>
             </article>

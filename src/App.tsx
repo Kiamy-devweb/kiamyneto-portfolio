@@ -11,17 +11,13 @@ const Skills = lazy(() => import("./sections/Skills"));
 const Projects = lazy(() => import("./sections/Projects"));
 const Contact = lazy(() => import("./sections/Contact"));
 
-// Página dedicada à NetoStore
 const NetoStore = lazy(() => import("./sections/NetoStore"));
+const NOS = lazy(() => import("./sections/NOS"));
 
 function App() {
-  // Verifica se estamos na página da NetoStore
-  const isNetoStorePage =
-    window.location.pathname.replace(/\/+$/, "") ===
-    "/projects/netostore";
+  const path = window.location.pathname.replace(/\/+$/, "");
 
-  // Página completa da NetoStore
-  if (isNetoStorePage) {
+  if (path === "/projects/netostore") {
     return (
       <Suspense fallback={null}>
         <NetoStore />
@@ -29,7 +25,14 @@ function App() {
     );
   }
 
-  // Página principal do portfólio
+  if (path === "/projects/nos") {
+    return (
+      <Suspense fallback={null}>
+        <NOS />
+      </Suspense>
+    );
+  }
+
   return (
     <>
       <Navbar />
