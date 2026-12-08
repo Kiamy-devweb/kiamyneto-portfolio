@@ -1,4 +1,4 @@
-
+import { ProjectGlance, ProjectCTA } from "../components/ProjectExtras";
 import {
   ArrowLeft,
   ArrowUpRight,
@@ -271,6 +271,15 @@ export default function NetoStore() {
           </div>
         </div>
 
+            <ProjectGlance
+          items={[
+            { label: "TYPE", value: "E-commerce platform" },
+            { label: "ROLE", value: "Full-Stack Developer" },
+            { label: "STARTED", value: "2023 · 16/20" },
+            { label: "STACK", value: "PHP · MySQL · JS" },
+            { label: "FEATURES", value: `${customerFeatures.length + adminFeatures.length} built` },
+          ]}
+        />
         {/* OVERVIEW */}
         <section className="netostore-intro">
           <div>
@@ -577,6 +586,7 @@ export default function NetoStore() {
           </p>
         </section>
 
+        <ProjectCTA name="NetoStore" kind="an online store" />
         {/* FOOTER */}
         <div className="netostore-bottom">
           <span>THANKS FOR EXPLORING NETOSTORE</span>

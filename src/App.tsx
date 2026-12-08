@@ -5,9 +5,11 @@ import "./style.css";
 import Navbar from "./components/Navbar";
 import Home from "./sections/Home";
 import Footer from "./components/Footer";
+import Effects from "./components/Effects";
 
 const About = lazy(() => import("./sections/About"));
 const Skills = lazy(() => import("./sections/Skills"));
+const Services = lazy(() => import("./sections/Services"));
 const Projects = lazy(() => import("./sections/Projects"));
 const Contact = lazy(() => import("./sections/Contact"));
 
@@ -20,6 +22,7 @@ function App() {
   if (path === "/projects/netostore") {
     return (
       <Suspense fallback={null}>
+        <Effects />          
         <NetoStore />
       </Suspense>
     );
@@ -28,6 +31,7 @@ function App() {
   if (path === "/projects/nos") {
     return (
       <Suspense fallback={null}>
+        <Effects />          
         <NOS />
       </Suspense>
     );
@@ -35,6 +39,7 @@ function App() {
 
   return (
     <>
+      <Effects />
       <Navbar />
 
       <main>
@@ -43,6 +48,7 @@ function App() {
         <Suspense fallback={null}>
           <About />
           <Skills />
+          <Services />
           <Projects />
           <Contact />
         </Suspense>

@@ -74,7 +74,7 @@ export default function Projects() {
 
         <div className="projects-heading">
           <span className="section-label">
-            03 / SELECTED WORK
+            04 / SELECTED WORK
           </span>
 
           <h2>

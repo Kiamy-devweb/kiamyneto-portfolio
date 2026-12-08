@@ -1,4 +1,4 @@
-
+import { ProjectGlance, ProjectCTA } from "../components/ProjectExtras";
 import {
   ArrowLeft,
   Heart,
@@ -165,7 +165,15 @@ export default function NOS() {
             <span>Socket.IO</span>
           </div>
         </header>
-
+        <ProjectGlance
+          items={[
+            { label: "TYPE", value: "Private web app" },
+            { label: "ROLE", value: "Full-Stack Developer" },
+            { label: "REAL-TIME", value: "Socket.IO" },
+            { label: "STACK", value: "React · Node · MySQL" },
+            { label: "FEATURES", value: `${features.length} built` },
+          ]}
+        />
         <section className="nos-section nos-overview">
           <div className="nos-section-heading">
             <span className="nos-section-label">01 / INTRODUCTION</span>
@@ -348,7 +356,7 @@ export default function NOS() {
             to protect personal information and user privacy.
           </p>
         </section>
-
+        <ProjectCTA name="NÓS" kind="a web app" />
         <footer className="nos-footer">
           <a href="/#projects">
             <ArrowLeft size={18} />

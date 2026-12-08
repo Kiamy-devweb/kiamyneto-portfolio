@@ -1,4 +1,5 @@
 
+import ContactForm from "../components/ContactForm";
 import {
   Mail,
   Camera,
@@ -13,7 +14,7 @@ export default function Contact() {
 
         <div className="contact-heading">
           <span className="section-label">
-            04 / GET IN TOUCH
+            05 / GET IN TOUCH
           </span>
 
           <h2>
@@ -41,6 +42,8 @@ export default function Contact() {
               <br />
               ideas into reality.
             </h3>
+
+            <ContactForm />
 
             <a
               href="mailto:kiamy.webdev@gmail.com"
